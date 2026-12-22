@@ -6,7 +6,7 @@ content-based recommendation under preference drift, evaluated on MovieLens.
 
 Authors: Ismail LACHHAB, Oussama SKIA, Mohammed EL MOUADDANE.
 
-This Space shows the frozen experimental results (aggregated metrics only). The raw
+This app shows the frozen experimental results (aggregated metrics only). The raw
 MovieLens ratings are not redistributed (dataset licence), so the live user demo runs
 only locally.
 
