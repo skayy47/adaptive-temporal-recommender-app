@@ -1,0 +1,81 @@
+horizon,a,b,group,n,mean_a,mean_b,mean_diff,ci_low,ci_high,better,worse,ties,stratum,interpretable
+30d,adaptive_decay,fixed_decay,drift_bin,2,0.0,0.0,0.0,0.0,0.0,0,0,2,high,False
+30d,adaptive_decay,fixed_decay,drift_bin,1,0.0,0.0,0.0,0.0,0.0,0,0,1,low,False
+30d,adaptive_decay,fixed_decay,drift_bin,4,0.0,0.0,0.0,0.0,0.0,0,0,4,medium,False
+30d,fixed_decay,static_content,drift_bin,2,0.0,0.0,0.0,0.0,0.0,0,0,2,high,False
+30d,fixed_decay,static_content,drift_bin,1,0.0,0.0,0.0,0.0,0.0,0,0,1,low,False
+30d,fixed_decay,static_content,drift_bin,4,0.0,0.0,0.0,0.0,0.0,0,0,4,medium,False
+30d,adaptive_decay,static_content,drift_bin,2,0.0,0.0,0.0,0.0,0.0,0,0,2,high,False
+30d,adaptive_decay,static_content,drift_bin,1,0.0,0.0,0.0,0.0,0.0,0,0,1,low,False
+30d,adaptive_decay,static_content,drift_bin,4,0.0,0.0,0.0,0.0,0.0,0,0,4,medium,False
+30d,recent_window,static_content,drift_bin,2,0.0,0.0,0.0,0.0,0.0,0,0,2,high,False
+30d,recent_window,static_content,drift_bin,1,0.0,0.0,0.0,0.0,0.0,0,0,1,low,False
+30d,recent_window,static_content,drift_bin,4,0.0,0.0,0.0,0.0,0.0,0,0,4,medium,False
+30d,adaptive_decay,fixed_decay,duration_bin,5,0.0,0.0,0.0,0.0,0.0,0,0,5,>= 365 d,False
+30d,adaptive_decay,fixed_decay,duration_bin,1,0.0,0.0,0.0,0.0,0.0,0,0,1,"[0, 1) d",False
+30d,adaptive_decay,fixed_decay,duration_bin,1,0.0,0.0,0.0,0.0,0.0,0,0,1,"[1, 30) d",False
+30d,fixed_decay,static_content,duration_bin,5,0.0,0.0,0.0,0.0,0.0,0,0,5,>= 365 d,False
+30d,fixed_decay,static_content,duration_bin,1,0.0,0.0,0.0,0.0,0.0,0,0,1,"[0, 1) d",False
+30d,fixed_decay,static_content,duration_bin,1,0.0,0.0,0.0,0.0,0.0,0,0,1,"[1, 30) d",False
+30d,adaptive_decay,static_content,duration_bin,5,0.0,0.0,0.0,0.0,0.0,0,0,5,>= 365 d,False
+30d,adaptive_decay,static_content,duration_bin,1,0.0,0.0,0.0,0.0,0.0,0,0,1,"[0, 1) d",False
+30d,adaptive_decay,static_content,duration_bin,1,0.0,0.0,0.0,0.0,0.0,0,0,1,"[1, 30) d",False
+30d,recent_window,static_content,duration_bin,5,0.0,0.0,0.0,0.0,0.0,0,0,5,>= 365 d,False
+30d,recent_window,static_content,duration_bin,1,0.0,0.0,0.0,0.0,0.0,0,0,1,"[0, 1) d",False
+30d,recent_window,static_content,duration_bin,1,0.0,0.0,0.0,0.0,0.0,0,0,1,"[1, 30) d",False
+180d,adaptive_decay,fixed_decay,drift_bin,4,0.0,0.0,0.0,0.0,0.0,0,0,4,high,False
+180d,adaptive_decay,fixed_decay,drift_bin,2,0.0,0.0,0.0,0.0,0.0,0,0,2,low,False
+180d,adaptive_decay,fixed_decay,drift_bin,9,0.008710918775408371,0.008710918775408371,0.0,0.0,0.0,0,0,9,medium,False
+180d,fixed_decay,static_content,drift_bin,4,0.0,0.0,0.0,0.0,0.0,0,0,4,high,False
+180d,fixed_decay,static_content,drift_bin,2,0.0,0.0,0.0,0.0,0.0,0,0,2,low,False
+180d,fixed_decay,static_content,drift_bin,9,0.008710918775408371,0.0,0.008710918775408371,0.0,0.026132756326225113,1,0,8,medium,False
+180d,adaptive_decay,static_content,drift_bin,4,0.0,0.0,0.0,0.0,0.0,0,0,4,high,False
+180d,adaptive_decay,static_content,drift_bin,2,0.0,0.0,0.0,0.0,0.0,0,0,2,low,False
+180d,adaptive_decay,static_content,drift_bin,9,0.008710918775408371,0.0,0.008710918775408371,0.0,0.026132756326225113,1,0,8,medium,False
+180d,recent_window,static_content,drift_bin,4,0.0,0.0,0.0,0.0,0.0,0,0,4,high,False
+180d,recent_window,static_content,drift_bin,2,0.0,0.0,0.0,0.0,0.0,0,0,2,low,False
+180d,recent_window,static_content,drift_bin,9,0.0,0.0,0.0,0.0,0.0,0,0,9,medium,False
+180d,adaptive_decay,fixed_decay,duration_bin,9,0.008710918775408371,0.008710918775408371,0.0,0.0,0.0,0,0,9,>= 365 d,False
+180d,adaptive_decay,fixed_decay,duration_bin,3,0.0,0.0,0.0,0.0,0.0,0,0,3,"[0, 1) d",False
+180d,adaptive_decay,fixed_decay,duration_bin,1,0.0,0.0,0.0,0.0,0.0,0,0,1,"[1, 30) d",False
+180d,adaptive_decay,fixed_decay,duration_bin,2,0.0,0.0,0.0,0.0,0.0,0,0,2,"[30, 365) d",False
+180d,fixed_decay,static_content,duration_bin,9,0.008710918775408371,0.0,0.008710918775408371,0.0,0.026132756326225113,1,0,8,>= 365 d,False
+180d,fixed_decay,static_content,duration_bin,3,0.0,0.0,0.0,0.0,0.0,0,0,3,"[0, 1) d",False
+180d,fixed_decay,static_content,duration_bin,1,0.0,0.0,0.0,0.0,0.0,0,0,1,"[1, 30) d",False
+180d,fixed_decay,static_content,duration_bin,2,0.0,0.0,0.0,0.0,0.0,0,0,2,"[30, 365) d",False
+180d,adaptive_decay,static_content,duration_bin,9,0.008710918775408371,0.0,0.008710918775408371,0.0,0.026132756326225113,1,0,8,>= 365 d,False
+180d,adaptive_decay,static_content,duration_bin,3,0.0,0.0,0.0,0.0,0.0,0,0,3,"[0, 1) d",False
+180d,adaptive_decay,static_content,duration_bin,1,0.0,0.0,0.0,0.0,0.0,0,0,1,"[1, 30) d",False
+180d,adaptive_decay,static_content,duration_bin,2,0.0,0.0,0.0,0.0,0.0,0,0,2,"[30, 365) d",False
+180d,recent_window,static_content,duration_bin,9,0.0,0.0,0.0,0.0,0.0,0,0,9,>= 365 d,False
+180d,recent_window,static_content,duration_bin,3,0.0,0.0,0.0,0.0,0.0,0,0,3,"[0, 1) d",False
+180d,recent_window,static_content,duration_bin,1,0.0,0.0,0.0,0.0,0.0,0,0,1,"[1, 30) d",False
+180d,recent_window,static_content,duration_bin,2,0.0,0.0,0.0,0.0,0.0,0,0,2,"[30, 365) d",False
+all,adaptive_decay,fixed_decay,drift_bin,9,0.024454640699786687,0.024454640699786687,0.0,0.0,0.0,0,0,9,high,False
+all,adaptive_decay,fixed_decay,drift_bin,3,0.0,0.0,0.0,0.0,0.0,0,0,3,low,False
+all,adaptive_decay,fixed_decay,drift_bin,13,0.026947132537535303,0.026947132537535303,0.0,0.0,0.0,0,0,13,medium,False
+all,fixed_decay,static_content,drift_bin,9,0.024454640699786687,0.04205565765184252,-0.017601016952055834,-0.04227101037066186,0.0,0,2,7,high,False
+all,fixed_decay,static_content,drift_bin,3,0.0,0.0,0.0,0.0,0.0,0,0,3,low,False
+all,fixed_decay,static_content,drift_bin,13,0.026947132537535303,0.0053408632259059445,0.02160626931162936,0.0,0.058788171859605345,2,0,11,medium,False
+all,adaptive_decay,static_content,drift_bin,9,0.024454640699786687,0.04205565765184252,-0.017601016952055834,-0.04227101037066186,0.0,0,2,7,high,False
+all,adaptive_decay,static_content,drift_bin,3,0.0,0.0,0.0,0.0,0.0,0,0,3,low,False
+all,adaptive_decay,static_content,drift_bin,13,0.026947132537535303,0.0053408632259059445,0.02160626931162936,0.0,0.058788171859605345,2,0,11,medium,False
+all,recent_window,static_content,drift_bin,9,0.04205565765184252,0.04205565765184252,0.0,0.0,0.0,0,0,9,high,False
+all,recent_window,static_content,drift_bin,3,0.0,0.0,0.0,0.0,0.0,0,0,3,low,False
+all,recent_window,static_content,drift_bin,13,0.0,0.0053408632259059445,-0.0053408632259059445,-0.016022589677717834,0.0,0,1,12,medium,False
+all,adaptive_decay,fixed_decay,duration_bin,12,0.029192726915663245,0.029192726915663245,0.0,0.0,0.0,0,0,12,>= 365 d,False
+all,adaptive_decay,fixed_decay,duration_bin,5,0.04401835325961604,0.04401835325961604,0.0,0.0,0.0,0,0,5,"[0, 1) d",False
+all,adaptive_decay,fixed_decay,duration_bin,3,0.0,0.0,0.0,0.0,0.0,0,0,3,"[1, 30) d",False
+all,adaptive_decay,fixed_decay,duration_bin,5,0.0,0.0,0.0,0.0,0.0,0,0,5,"[30, 365) d",False
+all,fixed_decay,static_content,duration_bin,12,0.029192726915663245,0.0057859351613981065,0.023406791754265136,0.0,0.05987996167164283,2,0,10,>= 365 d,False
+all,fixed_decay,static_content,duration_bin,5,0.04401835325961604,0.04401835325961604,0.0,0.0,0.0,0,0,5,"[0, 1) d",False
+all,fixed_decay,static_content,duration_bin,3,0.0,0.021206929399650576,-0.021206929399650576,-0.06362078819895173,0.0,0,1,2,"[1, 30) d",False
+all,fixed_decay,static_content,duration_bin,5,0.0,0.018957672873910158,-0.018957672873910158,-0.05687301862173048,0.0,0,1,4,"[30, 365) d",False
+all,adaptive_decay,static_content,duration_bin,12,0.029192726915663245,0.0057859351613981065,0.023406791754265136,0.0,0.05987996167164283,2,0,10,>= 365 d,False
+all,adaptive_decay,static_content,duration_bin,5,0.04401835325961604,0.04401835325961604,0.0,0.0,0.0,0,0,5,"[0, 1) d",False
+all,adaptive_decay,static_content,duration_bin,3,0.0,0.021206929399650576,-0.021206929399650576,-0.06362078819895173,0.0,0,1,2,"[1, 30) d",False
+all,adaptive_decay,static_content,duration_bin,5,0.0,0.018957672873910158,-0.018957672873910158,-0.05687301862173048,0.0,0,1,4,"[30, 365) d",False
+all,recent_window,static_content,duration_bin,12,0.0,0.0057859351613981065,-0.0057859351613981065,-0.01735780548419432,0.0,0,1,11,>= 365 d,False
+all,recent_window,static_content,duration_bin,5,0.04401835325961604,0.04401835325961604,0.0,0.0,0.0,0,0,5,"[0, 1) d",False
+all,recent_window,static_content,duration_bin,3,0.021206929399650576,0.021206929399650576,0.0,0.0,0.0,0,0,3,"[1, 30) d",False
+all,recent_window,static_content,duration_bin,5,0.018957672873910158,0.018957672873910158,0.0,0.0,0.0,0,0,5,"[30, 365) d",False

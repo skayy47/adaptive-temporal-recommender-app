@@ -1,0 +1,92 @@
+{
+  "dataset": "ml-1m",
+  "quantiles": [
+    0.8,
+    0.9
+  ],
+  "T1": "2000-12-02T14:52:18+00:00",
+  "T2": "2000-12-29T23:42:56+00:00",
+  "T1_unix": 975768738,
+  "T2_unix": 978133376,
+  "validation_exclusions": {
+    "users_with_future_positive": 1103,
+    "excluded_no_past_rating": 611,
+    "excluded_no_past_positive": 0,
+    "excluded_only_new_items": 0,
+    "evaluated_users": 492,
+    "future_positives": 57812,
+    "future_positives_inaccessible": 5
+  },
+  "test_exclusions": {
+    "30d": {
+      "users_with_future_positive": 548,
+      "excluded_no_past_rating": 23,
+      "excluded_no_past_positive": 0,
+      "excluded_only_new_items": 0,
+      "evaluated_users": 525,
+      "future_positives": 11952,
+      "future_positives_inaccessible": 2
+    },
+    "180d": {
+      "users_with_future_positive": 928,
+      "excluded_no_past_rating": 26,
+      "excluded_no_past_positive": 0,
+      "excluded_only_new_items": 1,
+      "evaluated_users": 901,
+      "future_positives": 28354,
+      "future_positives_inaccessible": 7
+    },
+    "all": {
+      "users_with_future_positive": 1188,
+      "excluded_no_past_rating": 29,
+      "excluded_no_past_positive": 2,
+      "excluded_only_new_items": 1,
+      "evaluated_users": 1156,
+      "future_positives": 54452,
+      "future_positives_inaccessible": 45
+    }
+  },
+  "selected_params": {
+    "popularity": {},
+    "item_based": {
+      "neighbors": 200
+    },
+    "static_content": {},
+    "recent_window": {
+      "window_days": 7
+    },
+    "fixed_decay": {
+      "half_life": 30
+    },
+    "adaptive_decay": {
+      "h_global": 30,
+      "h_max": 14,
+      "h_min": 7,
+      "min_gap_days": 0.0,
+      "min_positive_per_half": 2
+    }
+  },
+  "ablation_window_user_anchor": {
+    "anchor": "user_last_activity",
+    "window_days": 7
+  },
+  "h_global": 30,
+  "drift_terciles_validation": [
+    0.1014888381743976,
+    0.24255343225442724
+  ],
+  "drift_status_at_T2": {
+    "computed": 5979,
+    "insufficient": 28,
+    "no_positive": 4
+  },
+  "drift_at_T2_quantiles": [
+    0.003199776329145365,
+    0.08684713799930605,
+    0.1821682932663402,
+    0.3270754110749115,
+    1.0
+  ],
+  "catalog_items_T1": 3662,
+  "catalog_items_T2": 3678
+}

@@ -1,0 +1,44 @@
+{
+  "dataset": "ml-latest-small",
+  "horizon": "all",
+  "n_users": 25,
+  "half_lives": [
+    7,
+    14,
+    30,
+    60,
+    90,
+    180,
+    365,
+    730
+  ],
+  "users_all_h_tied": 19,
+  "mean_ndcg10": {
+    "oracle_per_user_h": 0.047482653701229734,
+    "fixed_selected": 0.022816179571441567,
+    "adaptive": 0.022816179571441567
+  },
+  "oracle_minus_fixed": {
+    "n": 25,
+    "mean_a": 0.047482653701229734,
+    "mean_b": 0.022816179571441567,
+    "mean_diff": 0.024666474129788174,
+    "ci_low": 0.0035118183137018305,
+    "ci_high": 0.05118466363099791,
+    "better": 5,
+    "worse": 0,
+    "ties": 20
+  },
+  "best_h_counts": {
+    "7": 3,
+    "60": 1,
+    "90": 1,
+    "730": 1
+  },
+  "spearman_drift_vs_best_h": {
+    "rho": 0.3946648814672956,
+    "p_value": 0.4387392515170163,
+    "n": 6
+  },
+  "note": "post-hoc, chosen on test: an optimistic upper bound, not a model"
+}

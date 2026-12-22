@@ -1,0 +1,48 @@
+{
+  "dataset": "ml-1m",
+  "horizon": "all",
+  "n_users": 1156,
+  "half_lives": [
+    7,
+    14,
+    30,
+    60,
+    90,
+    180,
+    365,
+    730
+  ],
+  "users_all_h_tied": 1041,
+  "mean_ndcg10": {
+    "oracle_per_user_h": 0.027080808361190204,
+    "fixed_selected": 0.02054565599110833,
+    "adaptive": 0.01959787006588029
+  },
+  "oracle_minus_fixed": {
+    "n": 1156,
+    "mean_a": 0.027080808361190204,
+    "mean_b": 0.02054565599110833,
+    "mean_diff": 0.006535152370081878,
+    "ci_low": 0.004758626056504217,
+    "ci_high": 0.008476902497555224,
+    "better": 79,
+    "worse": 0,
+    "ties": 1077
+  },
+  "best_h_counts": {
+    "7": 47,
+    "14": 25,
+    "30": 17,
+    "60": 12,
+    "90": 5,
+    "180": 3,
+    "365": 5,
+    "730": 1
+  },
+  "spearman_drift_vs_best_h": {
+    "rho": 0.013584052520635886,
+    "p_value": 0.8854309815806642,
+    "n": 115
+  },
+  "note": "post-hoc, chosen on test: an optimistic upper bound, not a model"
+}
